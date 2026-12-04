@@ -72,6 +72,9 @@ export class DataService {
 
   static formatParagraph(text: string): string {
     return text
+      .replaceAll(/(?:!\[[^\]]*\]\([^)]+\)\s*){2,}/g, (run: string) =>
+        `<div class="corematterGrid">${run.replaceAll(/\s+/g, ' ').trim()}</div>`
+      )
       .replaceAll(/!\[([^\]]*)\]\(([^)]+)\)/g, (_, alt: string, src: string) =>
         `<figure class="corematterFigure"><img class="corematterImg" src="${src}" alt="${alt}" loading="lazy">${
           alt ? `<figcaption class="corematterCaption">${alt}</figcaption>` : ''

@@ -1,22 +1,60 @@
 <div class="page" id="home">
   <h3 class="centered">Home</h3>
-  <h3>Hello 👋</h3>
-  <p>
-    I'm Ethan, an engineer with a passion for building things. As a third-year Computer Engineering
-    student at the University of Guelph, I love turning ideas into tangible solutions.
-  </p>
-  <h3>Featured Projects</h3>
-  <div id="featured">
-    <div class="featured-grid">
-      @for (chunk of featuredChunks(); track $index) {
-        <div class="featured-row">
-          @for (project of chunk; track project.title) {
-            <div class="featured-cell">
-              <app-project-card [project]="project" />
-            </div>
-          }
-        </div>
-      }
+
+  @if (currentPage() === 1) {
+    <h3>Hello 👋</h3>
+    <p>
+      I'm Ethan, an engineer with a passion for building things. As a third-year Computer
+      Engineering student at the University of Guelph, I enjoy projects where I get to work on the
+      mechanical, electrical and software sides, and see them through to a product I'm proud of.
+    </p>
+    <h3>Featured Projects</h3>
+    <div id="featured">
+      <div class="projects-grid">
+        @for (row of featuredRows(); track $index) {
+          <div class="projects-row">
+            @for (project of row; track project.title) {
+              <div class="projects-cell">
+                <app-project-card [project]="project" />
+              </div>
+            }
+          </div>
+        }
+      </div>
     </div>
+    <h3>More Projects</h3>
+  }
+
+  <ng-container *ngTemplateOutlet="pageNav" />
+
+  <div class="projects-grid">
+    @for (row of visibleRows(); track $index) {
+      <div class="projects-row">
+        @for (project of row; track project.title) {
+          <div class="projects-cell">
+            <app-project-card [project]="project" />
+          </div>
+        }
+      </div>
+    }
   </div>
+
+  <ng-container *ngTemplateOutlet="pageNav" />
 </div>
+
+<ng-template #pageNav>
+  @if (totalPages() > 1) {
+    <ul class="projectsNav">
+      @for (page of pageNumbers(); track page) {
+        <li>
+          <a
+            class="projectPagesNavText"
+            [style.textDecoration]="page === currentPage() ? 'underline' : 'none'"
+            (click)="goToPage(page)"
+            >{{ page }}</a
+          >
+        </li>
+      }
+    </ul>
+  }
+</ng-template>
