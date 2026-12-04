@@ -95,7 +95,22 @@ section ul {
   max-width: 50%;
   margin-left: auto;
   margin-right: auto;
-  border-radius: 8px;
+}
+
+.corematterGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1em;
+  margin: 1em 0;
+}
+
+.corematterGrid .corematterFigure {
+  margin: 0;
+}
+
+.corematterGrid .corematterImg {
+  max-width: 100%;
+  width: 100%;
 }
 
 .corematterCaption {
@@ -235,13 +250,13 @@ section ul {
   text-align: center;
 }
 
-#projectsNav li {
+.projectsNav li {
   display: inline;
   padding-left: 1em;
   padding-right: 1em;
 }
 
-#projectsNav {
+.projectsNav {
   display: flex;
   justify-content: center;
 }
@@ -338,7 +353,7 @@ section ul {
     padding-top: 0;
   }
 
-  #projectsNav li a {
+  .projectsNav li a {
     font-size: 1.5em;
   }
 

@@ -1,51 +1,57 @@
 [
   {
     "title": "Agricultural Robot Project",
-    "tldr": "Ongoing development",
+    "tldr": "Autonomous farm rover",
     "date": "2026-05-30",
-    "thumb": "/Corematter/grp2board.jpeg",
+    "thumb": "/Corematter/grp2cad.jpeg",
     "header": "/Headers/grp2header.png",
-    "paragraph": "- Custom aluminum laser cut and bent chassis\n- Custom STM32 control board with 4 MOSFET motor drivers for motor control, a UART connections, and an I2C bus\n- Raspberry Pi connection over UART\n- In progress GPS + IMU autonomous navigation with computer vision on the Raspberry Pi\n- Built an Angular remote control UI\n\n![Motor Control Board](/Corematter/grp2board.jpeg)\n\n![Robot CAD](/Corematter/grp2cad.jpeg)\n\n![Frame](/Corematter/grp2frame.jpeg)\n\n![Soldering](/Corematter/grp2soldering.jpeg)\n\n![Wheel](/Corematter/grp2wheel.jpg)\n\n\n\n![Robot Control Page](/Corematter/grp2web.png)",
+    "paragraph": "- Custom aluminum laser cut and bent chassis\n- Custom STM32 control board with 8 FAN7390 gate drivers and 16 MOSFETs forming 4 H-bridges, plus UART and I2C headers\n- 4 in-hub planetary gearboxes (~4:1) with bearings that carry the wheel load\n- Raspberry Pi connection over UART\n- In-progress autonomous navigation on the Raspberry Pi: ROS 2 nodes in Rust fusing GPS, IMU and camera (OpenCV)\n- Built an Angular remote control UI\n\n![Motor Control Board](/Corematter/grp2board.jpeg)\n\n![Robot CAD](/Corematter/grp2cad.jpeg)\n\n![Frame](/Corematter/grp2frame.jpeg)\n\n![Soldering](/Corematter/grp2soldering.jpeg)\n\n![Wheel](/Corematter/grp2wheel.jpg)\n\n![Robot Control Page](/Corematter/grp2web.png)",
+    "links": [
+      {
+        "displayText": "CAD",
+        "url": "https://cad.onshape.com/documents/2da6b7f449e0c0af3bde55e2/w/9167a1a80ec8d4e41714530e/e/61d433080db2f7f9296cfb94?renderMode=0&uiState=6aeea5514e30aa9ecdafb0fb"
+      }
+    ],
     "technologies": ["angular", "kicad", "stm32", "onshape", "javascript"],
     "display": true
   },
   {
     "title": "Power Distribution Board 2",
-    "tldr": "UofG Robotics Team Project",
+    "tldr": "Rover power board with on-board converters",
     "date": "2026-09-27",
-    "thumb": "/Thumbnails/pdbv3.png",
+    "thumb": "/Thumbnails/pdbv3.jpeg",
     "header": "/Headers/pvbv3schematic.png",
-    "paragraph": "Improved version of the original power distribution board. Integreated buck/boost converter modules, higher current capacity, and smaller footprint.",
+    "paragraph": "Improved version of the original power distribution board. It swaps the first board's off-the-shelf converter modules for on-board LM5176 four-switch buck-boost converters. It also carries more current and has a smaller footprint.\n\n![Testing](/Corematter/pdbv2testing.jpeg)",
     "technologies": ["kicad"],
     "display": true
   },
   {
     "title": "Fan Controller Board",
-    "tldr": "UofG Robotics Team Project",
+    "tldr": "Rover temperature and fan controller",
     "date": "2026-01-18",
     "thumb": "/Thumbnails/fanboardthumb.jpeg",
     "header": "/Headers/fanboardheader.png",
-    "paragraph": "The fan controller board monitors temperatures throughout the UGRTs rover. The board has 2 on board NTC probe headers and the ability to read temperature over CAN. The board can control 2 banks of daisy-chainable desktop fans through a standard connector. This board was designed to be compact and simple containing an STM32G0B1CET6. The PCB was designed using KiCad, produced by JLCPCB and soldered using a hotplate.",
+    "paragraph": "The fan controller board monitors temperatures throughout the UGRT's rover. The board has 2 on board NTC probe headers and the ability to read temperature over CAN. The board can control 2 banks of daisy-chainable desktop fans through a standard connector. This board was designed to be compact and simple containing an STM32G0B1CET6. The PCB was designed using KiCad, produced by JLCPCB and soldered using a hotplate.",
     "technologies": ["kicad"],
     "display": true
   },
   {
     "title": "Power Distribution Board",
-    "tldr": "UofG Robotics Team Project",
+    "tldr": "Rover power board for UofG Robotics Team",
     "date": "2025-11-10",
-    "thumb": "/Thumbnails/pdb.png",
+    "thumb": "/Thumbnails/pdbv1.jpeg",
     "header": "/Headers/pdbHeader.jpg",
-    "paragraph": "The power distribution board is a reliable and organized solution for managing power delivery to the UofG's rover's modules. The board was designed in KiCad, and supports and allocates power to various modules including some notable ones such as the Light, Arm, Fan, and Antenna boards. Each output was designed with its unique requirements in mind, ensuring correct routing and current capacity across all connections. \n\n A significant aspect of this project was the collaboration with team members, particularly with the mechanical subsection. Clear communication ensured the PCB's footprint met the constraints of the overall assembly. \n\n The board incorporates practices, such as dedicated ideal fuse protection for the major outputs, optimal power trace sizing, and connector orientations. Design decisions were influenced by past designs and collaboration with the team. \n\n A major struggle with this project was configuring the board in such a way that the converters would be close to the outputs but also fit within the board size requirements. I ended up deciding to mount the converters on top of the board on a tray. This is why there is a higher than normal count of connectors on the board. \n\n![Testing](/Corematter/pdbv1.jpeg)",
+    "paragraph": "The power distribution board is a reliable and organized solution for managing power delivery to the UofG Robotics Team rover's modules. The board was designed in KiCad, and supports and allocates power to various modules including some notable ones such as the Light, Arm, Fan, and Antenna boards. Each output was designed with its unique requirements in mind, ensuring correct routing and current capacity across all connections. \n\nA significant aspect of this project was the collaboration with team members, particularly with the mechanical subsection. Clear communication ensured the PCB's footprint met the constraints of the overall assembly. \n\nThe board uses dedicated ideal fuse protection for the major outputs, power traces sized for their current, and deliberate connector orientations. Design decisions were influenced by past designs and collaboration with the team. \n\nA major struggle with this project was configuring the board in such a way that the converters would be close to the outputs but also fit within the board size requirements. I ended up deciding to mount the converters on top of the board on a tray. This is why there is a higher than normal count of connectors on the board. \n\n![Testing](/Corematter/pdbv1.jpeg)\n\n![Power Distribution Board](/Thumbnails/pdb.png)",
     "technologies": ["onshape", "kicad"],
     "display": true
   },
   {
     "title": "Business Card",
-    "tldr": "STM32 Game Card",
+    "tldr": "PCB business card that plays Game of Life",
     "date": "2026-01-10",
     "thumb": "/Thumbnails/bcFront.jpg",
     "header": "/Headers/bcHeader.png",
-    "paragraph": "This is my business card. My business card is a PCB, using the STM32F103C8T6 microcontroller as it's brain. \n\nThe STM32 is connected to 6 push buttons and a 12x12 LED matrix. The push buttons and LED matrix are laid out to look like a GameBoy Classic. \n\nThe business card has a collection of common engineering related symbols, values, equations, and footprints on the back. The STM32 is programmed to simulate John Conway's Game of Life. \n\nThe push buttons allow you to control the game board and the power of the system. The Up/Down/Left/Right buttons move the cursor around when in edit mode. While in edit mode, a cursor will flash and the user can press B to toggle the selected pixel. To Pause/Play the game, the user can press A. While the game is paused the user can edit the board. \n\nSome cool patterns are printed across the front of the PCB. The QR code to my portfolio, and some contact info is also on the front of the PCB. \n\n This project was inspired by Mixtela's StyloCard.\n\n![Business Card Front](/Thumbnails/bcFront.jpg)",
+    "paragraph": "My business card is a PCB, using the STM32F103C8T6 microcontroller as its brain. \n\nThe STM32 is connected to 6 push buttons and a 12x12 LED matrix. The push buttons and LED matrix are laid out to look like a GameBoy Classic. \n\nThe business card has a collection of common engineering related symbols, values, equations, and footprints on the back. The STM32 is programmed to simulate John Conway's Game of Life. \n\nThe push buttons allow you to control the game board and the power of the system. The Up/Down/Left/Right buttons move the cursor around when in edit mode. While in edit mode, a cursor will flash and the user can press B to toggle the selected pixel. To Pause/Play the game, the user can press A. While the game is paused the user can edit the board. \n\nSome cool patterns are printed across the front of the PCB. The QR code to my portfolio, and some contact info is also on the front of the PCB. \n\nThis project was inspired by Mixtela's StyloCard.\n\n![Business Card Front](/Thumbnails/bcFront.jpg)\n\n![Fabricated Boards](/Corematter/businesscards.jpeg)",
     "links": [
       {
         "displayText": "GitHub",
@@ -57,11 +63,11 @@
   },
   {
     "title": "V10 Pneumatic Engine",
-    "tldr": "A model V10 engine that runs off of compressed air.",
+    "tldr": "Compressed-air model V10 engine",
     "date": "2024-09-20",
     "thumb": "/Thumbnails/engineCover.png",
     "header": "/Headers/engineHeader.png",
-    "paragraph": "Since my inline 3 engine model project I wanted to design a new model engine that could actually run without someone turning a crank. I was unsure what energy to base my new engine model off of until I saw a video by PolyProject3D on YouTube. He has made a collection of 3D printed engines that all run off of compressed air. The specific engine that peaked my interest is the V8 model engine he made. \n\n The reason why his V8 model engine intrigued me the most was because of the intricate intake and exhaust manifolds he designed. The manifolds and the performance of the engine lead me to be reminded of the Lexus LFA due to its high revving nature and unique sound characteristic. Due to this I decided I would design my own version of the engine PolyProject3D made but in V10 form in inspiration from the LFA. I figured it would be the perfect project to learn how to manufacture more detailed and stress-enduring part using SLM printing. \n\n This project is quickly growing in scope as this engine is now be paired to an entire system of 3D printed drivetrain components to form an entire functioning(ish) model car. So far I have the engine connected to a transmission and a differential with the frame sitting on all around double-wishbone suspension. I am not able to find affordable methods to manufacture my engine so I have stopped at assembling just the engine. The engine cranks and the valves rotate but not nearly smooth enough to run off of compressed air. I will proudly blame my Ender 3 for it's poor print qualities.",
+    "paragraph": "Since my inline 3 engine model project I wanted to design a new model engine that could actually run without someone turning a crank. I was unsure what energy to base my new engine model off of until I saw a video by PolyProject3D on YouTube. He has made a collection of 3D printed engines that all run off of compressed air. The specific engine that caught my interest is the V8 model engine he made. \n\nThe reason why his V8 model engine intrigued me the most was because of the intricate intake and exhaust manifolds he designed. The manifolds and the performance of the engine reminded me of the Lexus LFA due to its high revving nature and unique sound characteristic. Due to this I decided I would design my own version of the engine PolyProject3D made but in V10 form in inspiration from the LFA. I figured it would be the perfect project to learn how to manufacture more detailed and stress-enduring parts using SLM printing. \n\nThis project quickly grew in scope, as I paired the engine with a system of 3D printed drivetrain components to form a functioning(ish) model car. So far I have the engine connected to a transmission and a differential with the frame sitting on all around double-wishbone suspension. I am not able to find affordable methods to manufacture my engine so I have stopped at assembling just the engine. The engine cranks and the valves rotate but not nearly smooth enough to run off of compressed air. I will proudly blame my Ender 3 for its poor print qualities.",
     "links": [
       {
         "displayText": "OnShape",
@@ -73,11 +79,11 @@
   },
   {
     "title": "BasicMessanger",
-    "tldr": "Self hosted basic messaging app",
+    "tldr": "Self-hosted messaging app in Go",
     "date": "2025-05-21",
     "thumb": "/Thumbnails/basicMessanger.png",
     "header": "",
-    "paragraph": "BasicMessanger is a basic messaging web app. The front end is built with HTML, CSS, and JavaScript which makes requests to the backend REST API. The API is built in Golang using MariaDB to store messages. The server which runs the API runs on my self built linux Unraid machine in a docker container that automatically pulls docker images from the Github image. Images are automatically built with Github actions upon every commit. The learning goals of this project were to learn Golang, and SQL in a useful context.\n\nThere is no web-app for this project due to home network security concerns.",
+    "paragraph": "BasicMessanger is a basic messaging web app. The front end is built with HTML, CSS, and JavaScript which makes requests to the backend REST API. The API is built in Golang using MariaDB to store messages. The server which runs the API runs on my self built Linux Unraid machine in a docker container that automatically pulls docker images from the GitHub image. Images are automatically built with GitHub Actions upon every commit. The learning goals of this project were to learn Golang, and SQL in a useful context.\n\nThere is no web-app for this project due to home network security concerns.",
     "links": [
       {
         "displayText": "Github",
@@ -89,11 +95,11 @@
   },
   {
     "title": "Filedex",
-    "tldr": "Semantic file search engine",
+    "tldr": "Local AI-powered file search",
     "date": "2025-09-10",
     "thumb": "/Thumbnails/filedex.png",
     "header": "",
-    "paragraph": "*** About *** \nFiledex is a semantic file searching tool. Filedex is powered by Gemma3 using different models for different tasks. Model 1b is used for creating relations between tags. Model 4b is used for identifying tags for text files. Model 12b is used for identifying tags for image/PDF files.\n\nTags, relations, and directories are stored in SQLite.\n*** Usage ***\nFiledex needs to be told what folders to index. This way you have control over what you would like to be indexed. In the main menu you need to select 2. Add a directory to indexer to add a directory. To remove directories from the indexer select 3. Remove a directory from indexer. Currently if you remove a directory the related tags and information will not be removed. This prevents broken links from being introduced into the database. The justification behind this is that the relations made while tagging a folder might present better search results for unrelated folders/files.\n\nOnce you have added directories to Filedex you need to start an indexing job. To do this select 4. Start indexing job. Once you have selected this, you can not restart the task or cancel it without restarting the program. A notification will be sent to the console once the indexing is done. The indexing may take a long time depending on hardware and amount of files within the directories.\n\nFinally, once the indexer is done, select 1. Search to search. Filedex will try its best to relate your keyword(s) to files it has seen. Search results will vary from machine to machine and from run to run. This is because results from the LLM used is fairly random. The search tool is limited to 20 results. The results will automatically be sorted from most relevant to least. The relevancy is identified by the LLM so accuracy may be poor.\n\nTo reset the database:\n    - Delete the file named metadata.db.\n    - Duplicate the file named metadataE.db.\n    - Rename the duplicate file to metadata.db.\nIf there is an issue with resetting the database, re-clone the repository.\n*** Supported File Formats ***\n.txt .pdf .png .jpg\nSupport for HTML, CSS, XML, JS, and other plain text file formats will be added in the future.\n*** Demo ***\nThe picture of the folder which was used for the demo can be seen on the repository for this project. The picture contains a folder with various images, filenames are gibberish showing Filedex capabilities. Notice that the filenames are unrelated to the images. The images were sourced from Pexels.\n ** Search 1 **\nThe search corgi resulted in:\n1 - \\Users\\Ethan\\Desktop\\test\\pexels-gilberto-reyes-259461-825949.jpg (picture of dog with brown headband)\n2 - \\Users\\Ethan\\Desktop\\test\\pexels-hnoody93-58997.jpg (corgi)\n3 - \\Users\\Ethan\\Desktop\\test\\pexels-lum3n-44775-406014.jpg (beige dog head peeking out)\n4 - \\Users\\Ethan\\Desktop\\test\\pexels-pixabay-57416.jpg (orange cat licking paw)\n5 - \\Users\\Ethan\\Desktop\\test\\pexels-lina-1741205.jpg (orange cat with red bandana)\n\nAs we can see the results are generally related to the search for corgi. The only result that should have came up that did not was the picture of the 2 puppies. At the bottom of the list was results for cats which we can assume was related by a common tag like pet or animal. Because the link is indirect, the results popped up lower in the list.\n ** Search 2 **\nThe search sports car resulted in:\n1 - \\Users\\Ethan\\Desktop\\test\\pexels-alex-amorales-321095-909907.jpg (Audi)\n2 - \\Users\\Ethan\\Desktop\\test\\pexels-kelvin809-1519192.jpg (Hyundai)\n3 - \\Users\\Ethan\\Desktop\\test\\pexels-mayday-1545743.jpg (Audi)\n4 - \\Users\\Ethan\\Desktop\\test\\pexels-mikebirdy-170811.jpg (BMW)\n5 - \\Users\\Ethan\\Desktop\\test\\pexels-nordic-overdrive-202768-627678.jpg (Old Sporty Car)\n6 - \\Users\\Ethan\\Desktop\\test\\pexels-peely-712618.jpg (Classic Car)\n7 - \\Users\\Ethan\\Desktop\\test\\pexels-pixabay-210019.jpg (Alfa Romeo)\n8 - \\Users\\Ethan\\Desktop\\test\\pexels-zvolskiy-1637859.jpg (Alfa Romeo)\n\nAs we can see the results are generally related to the search for sports car. All the pictures of cars in the test folder came up as results.\nThe only result which was strange was the Hyundai picture. This picture appeared higher up in the list than most of the actual sports car pictures. This picture may have tags related to it invalidly by the LLM that make it appear high up in results. Upon searching for other car related search terms that the Hyundai picture vaguely connects to, the picture consistently appears too high up. This test demonstrates one of the flaws with Filedex.\n *** Future Plans ***\n   - Add the ability to reset the database from within the menu\n   - Add the ability to change the limit of search results\n   - Add the ability to customize the models used for each LLM task\n   - Add the ability to visualize the relation database\n   - Add MacOSX and Linux executables\n",
+    "paragraph": "*** About *** \nFiledex is a semantic file searching tool. Filedex is powered by Gemma3 using different models for different tasks. Model 1b is used for creating relations between tags. Model 4b is used for identifying tags for text files. Model 12b is used for identifying tags for image/PDF files.\n\nTags, relations, and directories are stored in SQLite.\n*** Usage ***\nFiledex needs to be told what folders to index. This way you have control over what you would like to be indexed. In the main menu you need to select 2. Add a directory to indexer to add a directory. To remove directories from the indexer select 3. Remove a directory from indexer. Currently if you remove a directory the related tags and information will not be removed. This prevents broken links from being introduced into the database. The justification behind this is that the relations made while tagging a folder might present better search results for unrelated folders/files.\n\nOnce you have added directories to Filedex you need to start an indexing job. To do this select 4. Start indexing job. Once you have selected this, you can not restart the task or cancel it without restarting the program. A notification will be sent to the console once the indexing is done. The indexing may take a long time depending on hardware and amount of files within the directories.\n\nFinally, once the indexer is done, select 1. Search to search. Filedex will try its best to relate your keyword(s) to files it has seen. Search results will vary from machine to machine and from run to run. This is because results from the LLM are fairly random. The search tool is limited to 20 results. The results will automatically be sorted from most relevant to least. The relevancy is identified by the LLM so accuracy may be poor.\n\nTo reset the database:\n    - Delete the file named metadata.db.\n    - Duplicate the file named metadataE.db.\n    - Rename the duplicate file to metadata.db.\nIf there is an issue with resetting the database, re-clone the repository.\n*** Supported File Formats ***\n.txt .pdf .png .jpg\nSupport for HTML, CSS, XML, JS, and other plain text file formats will be added in the future.\n*** Demo ***\nThe picture of the folder which was used for the demo can be seen on the repository for this project. The picture contains a folder with various images, filenames are gibberish showing Filedex capabilities. Notice that the filenames are unrelated to the images. The images were sourced from Pexels.\n ** Search 1 **\nThe search corgi resulted in:\n1 - \\Users\\Ethan\\Desktop\\test\\pexels-gilberto-reyes-259461-825949.jpg (picture of dog with brown headband)\n2 - \\Users\\Ethan\\Desktop\\test\\pexels-hnoody93-58997.jpg (corgi)\n3 - \\Users\\Ethan\\Desktop\\test\\pexels-lum3n-44775-406014.jpg (beige dog head peeking out)\n4 - \\Users\\Ethan\\Desktop\\test\\pexels-pixabay-57416.jpg (orange cat licking paw)\n5 - \\Users\\Ethan\\Desktop\\test\\pexels-lina-1741205.jpg (orange cat with red bandana)\n\nAs we can see the results are generally related to the search for corgi. The only result that should have come up that did not was the picture of the 2 puppies. At the bottom of the list was results for cats which we can assume was related by a common tag like pet or animal. Because the link is indirect, the results popped up lower in the list.\n ** Search 2 **\nThe search sports car resulted in:\n1 - \\Users\\Ethan\\Desktop\\test\\pexels-alex-amorales-321095-909907.jpg (Audi)\n2 - \\Users\\Ethan\\Desktop\\test\\pexels-kelvin809-1519192.jpg (Hyundai)\n3 - \\Users\\Ethan\\Desktop\\test\\pexels-mayday-1545743.jpg (Audi)\n4 - \\Users\\Ethan\\Desktop\\test\\pexels-mikebirdy-170811.jpg (BMW)\n5 - \\Users\\Ethan\\Desktop\\test\\pexels-nordic-overdrive-202768-627678.jpg (Old Sporty Car)\n6 - \\Users\\Ethan\\Desktop\\test\\pexels-peely-712618.jpg (Classic Car)\n7 - \\Users\\Ethan\\Desktop\\test\\pexels-pixabay-210019.jpg (Alfa Romeo)\n8 - \\Users\\Ethan\\Desktop\\test\\pexels-zvolskiy-1637859.jpg (Alfa Romeo)\n\nAs we can see the results are generally related to the search for sports car. All the pictures of cars in the test folder came up as results.\nThe only result which was strange was the Hyundai picture. This picture appeared higher up in the list than most of the actual sports car pictures. This picture may have tags related to it invalidly by the LLM that make it appear high up in results. Upon searching for other car related search terms that the Hyundai picture vaguely connects to, the picture consistently appears too high up. This test demonstrates one of the flaws with Filedex.\n *** Future Plans ***\n   - Add the ability to reset the database from within the menu\n   - Add the ability to change the limit of search results\n   - Add the ability to customize the models used for each LLM task\n   - Add the ability to visualize the relation database\n   - Add MacOSX and Linux executables\n",
     "links": [
       {
         "displayText": "Github",
@@ -104,12 +110,12 @@
     "display": true
   },
   {
-    "title": "2024 Battle Bots",
-    "tldr": "Build for the 2023-2024 HHSS battle bots season.",
+    "title": "Battle Bot",
+    "tldr": "High School Robotics Club Project",
     "date": "2024-05-13",
-    "thumb": "/Thumbnails/24battle-bot.png",
+    "thumb": "/Thumbnails/battle-bot.jpeg",
     "header": "/Headers/24btlbotHeader.png",
-    "paragraph": "The battle bot I built for the 2024 season was designed off of a year of experience where I learnt everything from where to buy affordable fasteners to how to best design a frame to resist attack. The robot for the 2024 season was completely redesigned from the ground up to prioritize frame rigidity, value, and fairness first. I decided to consider value and fairness as integral aspects because I could transfer what I thought was fair into the parts I was tasked with buying for the 2024 season. I needed to make sure that the parts I decided to buy were easy to learn with, effective in battle bots, but also effective for other activities (i.e. drones). I also needed to ensure that the teams could fairly compete no matter what skill level and budget at hand. \n\nThe reason why this specifically spoke to me is because I felt that the 2023 season was unfair due to the wide range of budget, team sizes, and robot sizes. There were no standards in the 2023 season. There was also no defined scoring system which meant teams were blindly going into the competition not knowing how a winner would be decided. These were all issues that were remedied in the 2024 season. I supplied fasteners to whomever needed them, 3D printing parts for other people when I could, designed rules to consider all aspects of battle (as to deter boring metas from forming), and I generally helped/mentored around 10 teams with their bots. I felt I had a lot more fun in the 2024 season and I hope a lot of other people did too as that is how I would measure my success. \n\n My battle bot had the following specs:\n- 4 1/2\" saw blade\n- Drone motor driven by a D2822 ESC (weapon)\n- Dual 25GA-370 drive motors driven by an L298N\n- Arduino Uno\n- Bluetooth receiver (smartphone control)\n- 50mm computer fan for cooling\n- 4 easy to swap 18650 Lithium-Ion batteries",
+    "paragraph": "The battle bot I built for the 2024 season was designed off of a year of experience where I learnt everything from where to buy affordable fasteners to how to best design a frame to resist attack. The robot for the 2024 season was completely redesigned from the ground up to prioritize frame rigidity, value, and fairness first. I decided to consider value and fairness as integral aspects because I could transfer what I thought was fair into the parts I was tasked with buying for the 2024 season. I needed to make sure that the parts I decided to buy were easy to learn with, effective in battle bots, but also effective for other activities (i.e. drones). I also needed to ensure that the teams could fairly compete no matter what skill level and budget at hand. \n\nThe reason why this specifically spoke to me is because I felt that the 2023 season was unfair due to the wide range of budget, team sizes, and robot sizes. There were no standards in the 2023 season. There was also no defined scoring system which meant teams were blindly going into the competition not knowing how a winner would be decided. These were all issues that were remedied in the 2024 season. I supplied fasteners to whoever needed them, 3D printed parts for other people when I could, designed rules to consider all aspects of battle (as to deter boring metas from forming), and I generally helped/mentored around 10 teams with their bots. I felt I had a lot more fun in the 2024 season and I hope a lot of other people did too as that is how I would measure my success. \n\nMy battle bot had the following specs:\n- 4 1/2\" saw blade\n- Drone motor driven by a D2822 ESC (weapon)\n- Dual 25GA-370 drive motors driven by an L298N\n- Arduino Uno\n- Bluetooth receiver (smartphone control)\n- 50mm computer fan for cooling\n- 4 easy to swap 18650 Lithium-Ion batteries",
     "links": [
       {
         "displayText": "OnShape",
@@ -121,11 +127,11 @@
   },
   {
     "title": "Circuit Layout Creator",
-    "tldr": "Web app to create perf-board representations.",
+    "tldr": "Browser-based perfboard layout tool",
     "date": "2023-04-03",
     "thumb": "/Thumbnails/clc.png",
     "header": "/Headers/circuitHeader.png",
-    "paragraph": "Circuit Layout Creator or CLC is an open source, circuit layout creation website. This project was inspired by DIYLC, with the main difference being that this web-app is compatible on all devices as long as they have a web browser and a physical keyboard. As it stands a basic circuit can be created from start to finish. The biggest change that needs to be made is an improvement to the current control scheme. Everything in this app is done through they keyboard which is the biggest suggested category of change given by the alpha-testers. The control system in the future will be able to integrate the mouse to click and drag components around.\n\nThe entire web-app is programmed in Javascript utilizing easy to read JSON files and custom component files to draw the components on the canvas. The custom component footprint language means that contributors can easily add components to the library.",
+    "paragraph": "Circuit Layout Creator or CLC is an open source, circuit layout creation website. This project was inspired by DIYLC, with the main difference being that this web-app is compatible on all devices as long as they have a web browser and a physical keyboard. As it stands a basic circuit can be created from start to finish. The biggest change that needs to be made is an improvement to the current control scheme. Everything in this app is done through the keyboard which is the biggest suggested category of change given by the alpha-testers. The control system in the future will be able to integrate the mouse to click and drag components around.\n\nThe entire web-app is programmed in Javascript utilizing easy to read JSON files and custom component files to draw the components on the canvas. The custom component footprint language means that contributors can easily add components to the library.",
     "links": [
       {
         "displayText": "Github",
@@ -161,11 +167,11 @@
   },
   {
     "title": "Automata",
-    "tldr": "Inline 3 model engine.",
+    "tldr": "Hand-cranked inline-3 engine model",
     "date": "2022-10-27",
     "thumb": "/Thumbnails/autom.png",
     "header": "/Headers/automataheader.jpg",
-    "paragraph": "This is a 3 cylinder, dual overhead cam engine model built for an automata project in GR11 using OnShape. This model was manufactured using a 3D printer, a laser cutter, and a lot of hot glue. This model operates with a hand-crank. The requirement for the automata project was to build a simple cam based toy but I was able to convince my teacher to let me stretch the idea of the project to build an engine model.",
+    "paragraph": "This is a 3 cylinder, dual overhead cam engine model built for an automata project in Grade 11 using OnShape. This model was manufactured using a 3D printer, a laser cutter, and a lot of hot glue. This model operates with a hand-crank. The requirement for the automata project was to build a simple cam based toy but I was able to convince my teacher to let me stretch the idea of the project to build an engine model.",
     "links": [
       {
         "displayText": "OnShape",
@@ -177,11 +183,11 @@
   },
   {
     "title": "Caved",
-    "tldr": "2D Remake of Minecraft.",
+    "tldr": "Terminal-based 2D sandbox game in Java",
     "date": "2022-01-25",
     "thumb": "/Thumbnails/caved.png",
     "header": "/Headers/cavedheader.png",
-    "paragraph": "Caved is a retro 2D terminal remake of the game Minecraft made in Java. Crafting, mining, sleeping, building, saving/loading maps, and killing mobs are all things possible in this game.\n\n The map is procedurally generated and the enemies are driven by a basic AI algorithm. \n\n This was the first major game I created in Java which I built in my Grade 11 Computer Science class. The map data is saved in a custom semi human readable format so that someone with basic education could modify their map. Caved will display the game in colour if the terminal the user used supported it, this results in an interesting gameplay experience.",
+    "paragraph": "Caved is a retro 2D terminal remake of the game Minecraft made in Java. Crafting, mining, sleeping, building, saving/loading maps, and killing mobs are all things possible in this game.\n\nThe map is procedurally generated and the enemies are driven by a basic AI algorithm. \n\nThis was the first major game I created in Java which I built in my Grade 11 Computer Science class. The map data is saved in a custom semi human readable format so that someone with basic education could modify their map. Caved will display the game in colour if the user's terminal supports it, this results in an interesting gameplay experience.",
     "links": [
       {
         "displayText": "Github",
@@ -205,15 +211,15 @@
       }
     ],
     "technologies": ["onshape", "arduino"],
-    "display": true
+    "display": false
   },
   {
     "title": "Farmunation",
-    "tldr": "2D, Javascript, Farming Game.",
+    "tldr": "Open-world 2D farming game",
     "date": "2022-05-11",
     "thumb": "/Thumbnails/farm.png",
     "header": "/Headers/farmunationheader.jpg",
-    "paragraph": "Farmunation is a 2D farming game that was created because of my love for farming games. The project took inspiration from games such as Farming Simulator and John Deere's: Harvest in the Heartland. The idea around this game was to give the player complete freedom and near limitless space for them to grow and develop their farm. Both Farming Simulator and Harvest in the Hearthland limit your map in some way. This game is not finished and still has a lot to complete.\n\n In Farmunation you can buy equipment, seeds, fertilizer, and decoration. I stopped development of this game as I got frustrated with the way drawing to the screen works in Javascript and the inherit flaws with the language Javascript.",
+    "paragraph": "Farmunation is a 2D farming game that was created because of my love for farming games. The project took inspiration from games such as Farming Simulator and John Deere's: Harvest in the Heartland. The idea around this game was to give the player complete freedom and near limitless space for them to grow and develop their farm. Both Farming Simulator and Harvest in the Heartland limit your map in some way. This game is not finished and still has a lot to complete.\n\nIn Farmunation you can buy equipment, seeds, fertilizer, and decoration. I stopped development of this game as I got frustrated with the way drawing to the screen works in Javascript and the inherent flaws with the language Javascript.",
     "links": [
       {
         "displayText": "Github",
@@ -295,7 +301,7 @@
     "title": "Fire Fighting Maze Robot",
     "tldr": "Autonomous fire fighting robot.",
     "header": "/Headers/mazerbt.png",
-    "paragraph": "This robot was made for my Grade 12 computer tech class using OnShape. It features a pair of ultrasonic sensors, an infrared sensor and a temperature sensor. All the sensors communicate to the Arduino which controls the wheels and pump using a L298N motor driver. I also built the maze that our class used for this project as tasked by my teacher. \n\n Additionally I learnt how to make an enclosure for the robot which both serves structural and aesthetic purposes which taught me how to better account for tolerances when 3D printing. I also learnt how to implement a basic maze navivation algorithm.",
+    "paragraph": "This robot was made for my Grade 12 computer tech class using OnShape. It features a pair of ultrasonic sensors, an infrared sensor and a temperature sensor. All the sensors communicate to the Arduino which controls the wheels and pump using a L298N motor driver. I also built the maze that our class used for this project as tasked by my teacher. \n\nAdditionally I learnt how to make an enclosure for the robot which both serves structural and aesthetic purposes which taught me how to better account for tolerances when 3D printing. I also learnt how to implement a basic maze navivation algorithm.",
     "date": "2024-05-29",
     "thumb": "/Thumbnails/fireBot.png",
     "links": [
@@ -305,7 +311,7 @@
       }
     ],
     "technologies": ["onshape", "arduino"],
-    "display": true
+    "display": false
   },
   {
     "title": "Dream House",
@@ -325,9 +331,9 @@
   },
   {
     "title": "Food Inc",
-    "tldr": "Android clicker game.",
+    "tldr": "Idle clicker game on Google Play",
     "header": "/Headers/foodheader.png",
-    "paragraph": "I made this game for fun using the Unity game engine. I published this game on the Google Play Store on which it obtained many downloads. This was my first large-scale project supporting many operating systems and was updated to add more content numerous times.\n\n This game gives you the ability to buy different upgrades and evolve the food that you were producing. I used the popular game Egg Inc as heavy inspiration and as such lots of gameplay loops and styles are found in my game.",
+    "paragraph": "I made this game for fun using the Unity game engine. I published this game on the Google Play Store on which it obtained many downloads. This was my first large-scale project supporting many operating systems and was updated to add more content numerous times.\n\nThis game gives you the ability to buy different upgrades and evolve the food that you were producing. I used the popular game Egg Inc as heavy inspiration and as such lots of gameplay loops and styles are found in my game.",
     "date": "2021-01-17",
     "thumb": "/Thumbnails/food.png",
     "links": [
@@ -357,9 +363,9 @@
   },
   {
     "title": "ecoConnect",
-    "tldr": "Tool to find local produce.",
+    "tldr": "Hackathon app for finding local produce",
     "header": "/Headers/ecoheader.png",
-    "paragraph": "I made this tool for the 2023 Spring Hacks Hackathon. This tool uses your location to show a sorted list of curated local produce stores. Each business has a latitude and longitude stored in the database which is put into the Haversine formula to determine the rough distance to the user. I attempted to write a script that would automatically grab business data from Google Maps but I wanted to avoid having to pay for API credits. I also tried to make a web scraper to get data without paying for an API but I could not guarentee the quality of the data provided to the user.",
+    "paragraph": "I made this tool for the 2023 Spring Hacks Hackathon. This tool uses your location to show a sorted list of curated local produce stores. Each business has a latitude and longitude stored in the database which is put into the Haversine formula to determine the rough distance to the user. I attempted to write a script that would automatically grab business data from Google Maps but I wanted to avoid having to pay for API credits. I also tried to make a web scraper to get data without paying for an API but I could not guarantee the quality of the data provided to the user.",
     "date": "2023-05-20",
     "thumb": "/Thumbnails/eco.png",
     "links": [
@@ -433,6 +439,6 @@
       }
     ],
     "technologies": ["onshape"],
-    "display": true
+    "display": false
   }
 ]
