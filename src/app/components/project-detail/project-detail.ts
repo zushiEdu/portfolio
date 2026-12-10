@@ -1,5 +1,6 @@
 import { Component, computed, inject, signal, OnInit } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
+import { Title } from '@angular/platform-browser';
 import { DataService } from '../../services/data.service';
 import type { Project } from '../../models/project.interface';
 
@@ -12,6 +13,7 @@ import type { Project } from '../../models/project.interface';
 export class ProjectDetail implements OnInit {
   private route = inject(ActivatedRoute);
   private dataService = inject(DataService);
+  private title = inject(Title);
 
   project = signal<Project | undefined>(undefined);
   formattedParagraph = computed(() => {
@@ -23,9 +25,11 @@ export class ProjectDetail implements OnInit {
     this.route.params.subscribe((params) => {
       const titleSlug = params['title'];
       this.dataService.getProjects().subscribe((projects) => {
-        this.project.set(
-          this.dataService.getProjectByTitle(projects, titleSlug)
-        );
+        const project = this.dataService.getProjectByTitle(projects, titleSlug);
+        this.project.set(project);
+        if (project) {
+          this.title.setTitle(`${project.title} | Ethan Huber`);
+        }
       });
     });
   }
