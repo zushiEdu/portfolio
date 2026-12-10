@@ -20,7 +20,7 @@
     "tldr": "Rover power board with on-board converters",
     "date": "2026-09-27",
     "thumb": "/Thumbnails/pdbv3.jpeg",
-    "header": "/Headers/pvbv3schematic.png",
+    "header": "/Headers/pvbv3schematic.jpg",
     "paragraph": "Improved version of the original power distribution board. It swaps the first board's off-the-shelf converter modules for on-board LM5176 four-switch buck-boost converters. It also carries more current and has a smaller footprint.\n\n![Testing](/Corematter/pdbv2testing.jpeg)",
     "technologies": ["kicad"],
     "display": true
@@ -30,7 +30,7 @@
     "tldr": "Rover temperature and fan controller",
     "date": "2026-01-18",
     "thumb": "/Thumbnails/fanboardthumb.jpeg",
-    "header": "/Headers/fanboardheader.png",
+    "header": "/Headers/fanboardheader.jpg",
     "paragraph": "The fan controller board monitors temperatures throughout the UGRT's rover. The board has 2 on board NTC probe headers and the ability to read temperature over CAN. The board can control 2 banks of daisy-chainable desktop fans through a standard connector. This board was designed to be compact and simple containing an STM32G0B1CET6. The PCB was designed using KiCad, produced by JLCPCB and soldered using a hotplate.",
     "technologies": ["kicad"],
     "display": true
@@ -41,7 +41,7 @@
     "date": "2025-11-10",
     "thumb": "/Thumbnails/pdbv1.jpeg",
     "header": "/Headers/pdbHeader.jpg",
-    "paragraph": "The power distribution board is a reliable and organized solution for managing power delivery to the UofG Robotics Team rover's modules. The board was designed in KiCad, and supports and allocates power to various modules including some notable ones such as the Light, Arm, Fan, and Antenna boards. Each output was designed with its unique requirements in mind, ensuring correct routing and current capacity across all connections. \n\nA significant aspect of this project was the collaboration with team members, particularly with the mechanical subsection. Clear communication ensured the PCB's footprint met the constraints of the overall assembly. \n\nThe board uses dedicated ideal fuse protection for the major outputs, power traces sized for their current, and deliberate connector orientations. Design decisions were influenced by past designs and collaboration with the team. \n\nA major struggle with this project was configuring the board in such a way that the converters would be close to the outputs but also fit within the board size requirements. I ended up deciding to mount the converters on top of the board on a tray. This is why there is a higher than normal count of connectors on the board. \n\n![Testing](/Corematter/pdbv1.jpeg)\n\n![Power Distribution Board](/Thumbnails/pdb.png)",
+    "paragraph": "The power distribution board is a reliable and organized solution for managing power delivery to the UofG Robotics Team rover's modules. The board was designed in KiCad, and supports and allocates power to various modules including some notable ones such as the Light, Arm, Fan, and Antenna boards. Each output was designed with its unique requirements in mind, ensuring correct routing and current capacity across all connections. \n\nA significant aspect of this project was the collaboration with team members, particularly with the mechanical subsection. Clear communication ensured the PCB's footprint met the constraints of the overall assembly. \n\nThe board uses dedicated ideal fuse protection for the major outputs, power traces sized for their current, and deliberate connector orientations. Design decisions were influenced by past designs and collaboration with the team. \n\nA major struggle with this project was configuring the board in such a way that the converters would be close to the outputs but also fit within the board size requirements. I ended up deciding to mount the converters on top of the board on a tray. This is why there is a higher than normal count of connectors on the board. \n\n![Testing](/Corematter/pdbv1.jpeg)\n\n![Power Distribution Board](/Thumbnails/pdb.jpg)",
     "technologies": ["onshape", "kicad"],
     "display": true
   },
@@ -50,7 +50,7 @@
     "tldr": "PCB business card that plays Game of Life",
     "date": "2026-01-10",
     "thumb": "/Thumbnails/bcFront.jpg",
-    "header": "/Headers/bcHeader.png",
+    "header": "/Headers/bcHeader.jpg",
     "paragraph": "My business card is a PCB, using the STM32F103C8T6 microcontroller as its brain. \n\nThe STM32 is connected to 6 push buttons and a 12x12 LED matrix. The push buttons and LED matrix are laid out to look like a GameBoy Classic. \n\nThe business card has a collection of common engineering related symbols, values, equations, and footprints on the back. The STM32 is programmed to simulate John Conway's Game of Life. \n\nThe push buttons allow you to control the game board and the power of the system. The Up/Down/Left/Right buttons move the cursor around when in edit mode. While in edit mode, a cursor will flash and the user can press B to toggle the selected pixel. To Pause/Play the game, the user can press A. While the game is paused the user can edit the board. \n\nSome cool patterns are printed across the front of the PCB. The QR code to my portfolio, and some contact info is also on the front of the PCB. \n\nThis project was inspired by Mixtela's StyloCard.\n\n![Business Card Front](/Thumbnails/bcFront.jpg)\n\n![Fabricated Boards](/Corematter/businesscards.jpeg)",
     "links": [
       {
@@ -65,8 +65,8 @@
     "title": "V10 Pneumatic Engine",
     "tldr": "Compressed-air model V10 engine",
     "date": "2024-09-20",
-    "thumb": "/Thumbnails/engineCover.png",
-    "header": "/Headers/engineHeader.png",
+    "thumb": "/Thumbnails/engineCover.jpg",
+    "header": "/Headers/engineHeader.jpg",
     "paragraph": "Since my inline 3 engine model project I wanted to design a new model engine that could actually run without someone turning a crank. I was unsure what energy to base my new engine model off of until I saw a video by PolyProject3D on YouTube. He has made a collection of 3D printed engines that all run off of compressed air. The specific engine that caught my interest is the V8 model engine he made. \n\nThe reason why his V8 model engine intrigued me the most was because of the intricate intake and exhaust manifolds he designed. The manifolds and the performance of the engine reminded me of the Lexus LFA due to its high revving nature and unique sound characteristic. Due to this I decided I would design my own version of the engine PolyProject3D made but in V10 form in inspiration from the LFA. I figured it would be the perfect project to learn how to manufacture more detailed and stress-enduring parts using SLM printing. \n\nThis project quickly grew in scope, as I paired the engine with a system of 3D printed drivetrain components to form a functioning(ish) model car. So far I have the engine connected to a transmission and a differential with the frame sitting on all around double-wishbone suspension. I am not able to find affordable methods to manufacture my engine so I have stopped at assembling just the engine. The engine cranks and the valves rotate but not nearly smooth enough to run off of compressed air. I will proudly blame my Ender 3 for its poor print qualities.",
     "links": [
       {
@@ -153,8 +153,8 @@
     "title": "Tech Design Starter House",
     "tldr": "Starter home designed in Gr11 Tech Design.",
     "date": "2023-01-18",
-    "thumb": "/Thumbnails/strHouse.png",
-    "header": "/Headers/househeader.png",
+    "thumb": "/Thumbnails/strHouse.jpg",
+    "header": "/Headers/househeader.jpg",
     "paragraph": "Average starter house designed with a maximum 2500sq ft restriction. The design of this house maintains a set of defined colors and materials throughout appliances, furniture and building materials. This house was designed in Gr11 tech design using Revit.",
     "links": [
       {
@@ -169,7 +169,7 @@
     "title": "Automata",
     "tldr": "Hand-cranked inline-3 engine model",
     "date": "2022-10-27",
-    "thumb": "/Thumbnails/autom.png",
+    "thumb": "/Thumbnails/autom.jpg",
     "header": "/Headers/automataheader.jpg",
     "paragraph": "This is a 3 cylinder, dual overhead cam engine model built for an automata project in Grade 11 using OnShape. This model was manufactured using a 3D printer, a laser cutter, and a lot of hot glue. This model operates with a hand-crank. The requirement for the automata project was to build a simple cam based toy but I was able to convince my teacher to let me stretch the idea of the project to build an engine model.",
     "links": [
@@ -201,8 +201,8 @@
     "title": "2023 Battle Bots",
     "tldr": "Build for the 2022-2023 HHSS battle bots season.",
     "date": "2023-06-26",
-    "thumb": "/Thumbnails/23battle-bot.png",
-    "header": "/Headers/23btlbotHeader.png",
+    "thumb": "/Thumbnails/23battle-bot.jpg",
+    "header": "/Headers/23btlbotHeader.jpg",
     "paragraph": "This is the Battle Bot for the HHSS 2022-2023 battle season. This bot uses a plastic spinner as its weapon, driven by an old weed wackers DC motor. The drive train is powered by a pair of 25GA-370 motors controlled through dual L288N drivers and an Arduino Uno receiving bluetooth control inputs. The components in this robot are air cooled by a 50mm computer fan. There was not enough detailed CAD planning involved in this project as it was my groups first time building a complex electromechanical system. A lot of components were just stacked on top of whatever could have held something. We also could not find a suitable weapon to use so we just ended up throwing together a plastic spinner. A lot was learnt while making this robot.",
     "links": [
       {
@@ -271,7 +271,7 @@
     "header": "/Headers/kartHeader.png",
     "paragraph": "This facility was made in my Grade 12 tech design class using Revit. The facility contains a two story, indoor and outdoor track with multiple configurations. It features a second floor viewing loft, a machine shop for maintenance and a lobby. For floor plans and more 3d views/information, check out the PFD.",
     "date": "2024-04-28",
-    "thumb": "/Thumbnails/kart.png",
+    "thumb": "/Thumbnails/kart.jpg",
     "links": [
       {
         "displayText": "PDF",
@@ -284,10 +284,10 @@
   {
     "title": "Urban Shelter",
     "tldr": "Modern urban shelter made in Grade 12 Tech Design.",
-    "header": "/Headers/shelterHeader.png",
+    "header": "/Headers/shelterHeader.jpg",
     "paragraph": "An urban shelter made in my Grade 12 tech design class using Onshape. Features an eco-friendly water recovery system and a minimalist, pet-friendly water fountain. It's key design feature is the back wall with a grating to allow for natural light to pass through but still block wind. \n\nThe roof lofts from an arch into a ripple shape in the back to both direct water naturally and look pleasing.",
     "date": "2024-03-27",
-    "thumb": "/Thumbnails/shelter.png",
+    "thumb": "/Thumbnails/shelter.jpg",
     "links": [
       {
         "displayText": "OnShape",
@@ -300,7 +300,7 @@
   {
     "title": "Fire Fighting Maze Robot",
     "tldr": "Autonomous fire fighting robot.",
-    "header": "/Headers/mazerbt.png",
+    "header": "/Headers/mazerbt.jpg",
     "paragraph": "This robot was made for my Grade 12 computer tech class using OnShape. It features a pair of ultrasonic sensors, an infrared sensor and a temperature sensor. All the sensors communicate to the Arduino which controls the wheels and pump using a L298N motor driver. I also built the maze that our class used for this project as tasked by my teacher. \n\nAdditionally I learnt how to make an enclosure for the robot which both serves structural and aesthetic purposes which taught me how to better account for tolerances when 3D printing. I also learnt how to implement a basic maze navivation algorithm.",
     "date": "2024-05-29",
     "thumb": "/Thumbnails/fireBot.png",
@@ -316,10 +316,10 @@
   {
     "title": "Dream House",
     "tldr": "Dream house designed in Grade 12 Tech Design.",
-    "header": "/Headers/drmHouseHeader2.png",
+    "header": "/Headers/drmHouseHeader2.jpg",
     "paragraph": "Made for my Grade 12 tech design class using Revit. Features many places to put a car including a car lift. Up to 14 people can comfortably sleep in this home, this includes a guest suite above the garage. Contains unique features such as an infinity pool, gym, theatre, conversation pit and a wine cellar.",
     "date": "2024-05-29",
-    "thumb": "/Thumbnails/drmHouse.png",
+    "thumb": "/Thumbnails/drmHouse.jpg",
     "links": [
       {
         "displayText": "PDF",
@@ -348,10 +348,10 @@
   {
     "title": "Zushi Online Games",
     "tldr": "CoolMathGames copy.",
-    "header": "/Headers/onlineheader.png",
+    "header": "/Headers/onlineheader.jpg",
     "paragraph": "I started developing this website in grade 7 and continued development throughout grade 8. I wanted to be able to share and show my games to my friends so I compiled all my Unity games to run in the web and uploaded it to the website. This website was my first exposure to developing and hosting websites.",
     "date": "2019-02-13",
-    "thumb": "/Thumbnails/online.png",
+    "thumb": "/Thumbnails/online.jpg",
     "links": [
       {
         "displayText": "Website",
@@ -364,10 +364,10 @@
   {
     "title": "ecoConnect",
     "tldr": "Hackathon app for finding local produce",
-    "header": "/Headers/ecoheader.png",
+    "header": "/Headers/ecoheader.jpg",
     "paragraph": "I made this tool for the 2023 Spring Hacks Hackathon. This tool uses your location to show a sorted list of curated local produce stores. Each business has a latitude and longitude stored in the database which is put into the Haversine formula to determine the rough distance to the user. I attempted to write a script that would automatically grab business data from Google Maps but I wanted to avoid having to pay for API credits. I also tried to make a web scraper to get data without paying for an API but I could not guarantee the quality of the data provided to the user.",
     "date": "2023-05-20",
-    "thumb": "/Thumbnails/eco.png",
+    "thumb": "/Thumbnails/eco.jpg",
     "links": [
       {
         "displayText": "Website",
@@ -428,10 +428,10 @@
   {
     "title": "Ping Pong Ball Launcher",
     "tldr": "Fully automatic.",
-    "header": "/Headers/launcherView2.png",
+    "header": "/Headers/launcherView2.jpg",
     "paragraph": "In this project I designed a fully automatic ping pong ball launcher machine. The only thing that drives the machine is a single DC motor. The entire \"logic\" that fires ping pong balls is all mechanical. The motor rotates a gear with a linkage attached to it. The linkage pushes a shuttle back and forth in the left side of the slide. The slide resets and triggers the firing mechanism. The firing mechanism is wound up with a compression spring and triggered with a lever at the full back position of the slide. Ping pong balls are held in a simple 3D printed tube. The launcher was designed to be manufactured by a lazer cutter and a 3D printer allowing for cheap and easy construction.",
     "date": "2024-05-24",
-    "thumb": "/Headers/ballLauncher.png",
+    "thumb": "/Headers/ballLauncher.jpg",
     "links": [
       {
         "displayText": "OnShape",
