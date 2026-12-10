@@ -6,12 +6,12 @@ import { AboutMe } from './components/about-me/about-me';
 import { Resume } from './components/resume/resume';
 
 export const routes: Routes = [
-  { path: 'home', component: Home },
+  { path: 'home', component: Home, title: 'Ethan Huber | Personal Website' },
   { path: 'projects', redirectTo: '/home', pathMatch: 'full' },
   { path: 'projects/:title', component: ProjectDetail },
-  { path: 'photography', component: Photography },
-  { path: 'about-me', component: AboutMe },
-  { path: 'resume', component: Resume },
+  { path: 'photography', component: Photography, title: 'Photography | Ethan Huber' },
+  { path: 'about-me', component: AboutMe, title: 'About Me | Ethan Huber' },
+  { path: 'resume', component: Resume, title: 'Resume | Ethan Huber' },
   { path: '', redirectTo: '/home', pathMatch: 'full' },
   { path: '**', redirectTo: '/home' },
 ];
