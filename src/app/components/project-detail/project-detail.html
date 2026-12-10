@@ -4,7 +4,7 @@
     <h2>{{ p.title }}</h2>
 
     @if (p.header) {
-      <img class="moreInfoHeader" [src]="p.header" loading="lazy" />
+      <img class="moreInfoHeader" [src]="p.header" [alt]="p.title" />
     }
 
     <p style="display:inline">{{ p.date }}</p>
@@ -15,6 +15,7 @@
         <a
           [href]="link.url"
           target="_blank"
+          rel="noopener"
           style="display:inline; text-decoration:underline"
         >{{ link.displayText }}</a>
       }
@@ -23,7 +24,7 @@
     @if (p.technologies?.length) {
       <a> | </a>
       @for (tech of p.technologies; track tech) {
-        <img class="techIcon" [src]="getIcon(tech)" />
+        <img class="techIcon" [src]="getIcon(tech)" [alt]="tech" [title]="tech" />
       }
     }
 

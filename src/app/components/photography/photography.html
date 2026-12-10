@@ -12,14 +12,14 @@
       <td id="photoCol1">
         @for (photo of col1(); track photo.url) {
           <a [href]="photo.durl" download>
-            <img [src]="photo.url" loading="lazy" />
+            <img [src]="photo.url" alt="Photograph by Ethan Huber" loading="lazy" />
           </a>
         }
       </td>
       <td id="photoCol2">
         @for (photo of col2(); track photo.url) {
           <a [href]="photo.durl" download>
-            <img [src]="photo.url" loading="lazy" />
+            <img [src]="photo.url" alt="Photograph by Ethan Huber" loading="lazy" />
           </a>
         }
       </td>
